@@ -15,6 +15,7 @@
     <li>Fabricate the bracket.</li>
     <li>Install the CIM motor in your bracket.</li>
     <li>Wiring up the CIM motor for testing and run it.</li>
+</ul>
 
 <h3>Servo motor bracket</h3>
 <ul><li>Create a dimensioned drawing of a bracket for a servo motor.</li>
