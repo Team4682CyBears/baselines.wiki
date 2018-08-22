@@ -7,6 +7,15 @@
     <li>Install the CIM motor in your bracket.</li>
     <li>Wiring up the CIM motor for testing and run it.</li>
 </ul>
+
+<h3>Gearbox motor bracket</h3>
+<ul><li>Create a dimensioned drawing of a bracket for a gearbox REDLINE motor.  Your bracket should allow the hex shaft of the gearbox to pass through it as well as have QTY (4) holes at the corners for bolts to pass through for mounting.</li>
+    <li>Choose the appropriate aluminum to cut the bracket out of.</li>
+    <li>Create a CAD model of the bracket.</li>
+    <li>Fabricate the bracket.</li>
+    <li>Install the CIM motor in your bracket.</li>
+    <li>Wiring up the CIM motor for testing and run it.</li>
+
 <h3>Servo motor bracket</h3>
 <ul><li>Create a dimensioned drawing of a bracket for a servo motor.</li>
     <li>Choose the appropriate aluminum to cut the bracket out of.</li>
