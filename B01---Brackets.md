@@ -1,6 +1,6 @@
 <h1>Brackets</h1>
 <h3>CIM motor bracket</h3>
-<ul><li>Create a dimensioned drawing of a bracket for a CIM motor.</li>
+<ul><li>Create a dimensioned drawing of a bracket for a CIM motor.  Your bracket should allow the shaft of the CIM motor to pass through it with a spur gear installed as well as have QTY (4) holes at the corners for bolts to pass through for mounting.</li>
     <li>Choose the appropriate aluminum to cut the bracket out of.</li>
     <li>Create a CAD model of the bracket.</li>
     <li>Fabricate the bracket.</li>
