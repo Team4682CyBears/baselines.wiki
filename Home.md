@@ -26,6 +26,7 @@
            <li>Oscillating multitool</li>
            <li>Milling machine (canned cycles)</li>
            <li>Milling machine (manual)</li>
+        </ul>
    </ul></p>
 <p><b>Projects</b></p>
 <p><ul><li>Brackets</li>
