@@ -3,6 +3,7 @@
 <p><b>Lessons</b></p>
 <p><ul><li>Coding</li>
        <ul><li>Java</li>
+           <li>Git</li>
            <li>Digital IO</li>
            <li>Analog IO</li>
        </ul>
