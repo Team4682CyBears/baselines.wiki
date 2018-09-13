@@ -20,13 +20,22 @@
            <li>Abrasion</li>
            <li>Screws</li>
            <li>Metal bending/forming</li>
+           <li>Broaching</li>
+           <li>Restraining: Shaft collars, set screws, E-clips, etc.</li>
+           <li>Tapping</li>
            <li>Belts</li>
-           <li>Gearing</li>
            <li>Dremel</li>
-           <li>3d Printing</li>
+           <li>3D Printing</li>
            <li>Oscillating multitool</li>
            <li>Milling machine (canned cycles)</li>
            <li>Milling machine (manual)</li>
+        </ul>
+       <li>Mechanical Design</li>
+       <ul><li>Technical Drawings</li>
+           <li>Materials</li>
+           <li>Mechanisms</li>
+           <li>Drive bases</li>
+           <li>Gearing</li>
         </ul>
    </ul></p>
 <p><b>Projects</b></p>
