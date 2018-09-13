@@ -1,5 +1,5 @@
 <h1>Welcome to the Baselines Wiki!</h1>
-<h3>Baseline is how new members of Team 4682 Bravebots will be provided with the knowledge of how to be successful in FIRST Robotics.  It is designed to provide members with a standard set of knowledge of how to accomplish certain tasks that are common in FRC robot construction.  They are broken into lesson topics and projects as follows:</h3>
+<h3>Baseline is how new members of Team 4682 Bravebots will be provided with the knowledge of how to be successful in FIRST Robotics.  It is designed to provide members with a standard set of knowledge of how to accomplish certain tasks that are common in FRC robot construction. They are broken into lesson topics and projects as follows:</h3>
 <p><b>Lessons</b></p>
 <p><ul><li>Coding</li>
        <ul><li>Java</li>
@@ -45,3 +45,5 @@
         <li>Pneumatics</li>
    </ul></p>
 <h3>Lessons are meant to be completed prior to beginning the projects and the projects are designed to move in difficulty in relation to the lessons.  Meaning after completing the first couple of Lessons a team member should be able to accomplish the first Project.</h3>
+
+[Link](https://docs.google.com/spreadsheets/d/16Rfeywa3RejvFhM437gX4PmWicolyFxRHLrPfghTUBo/edit?usp=sharing) to Google sheets tracking chart.
