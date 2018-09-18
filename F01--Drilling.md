@@ -3,8 +3,8 @@
     <li>Using the chuck on a drill</li>
     <li>Twist drill bit sizes (get a chart)</li>
     <li>Wood vs metal</li>
-    <li>Steps to drill a hole</li>
-    <ol><li>Mark hole location</li>
+    <ol><li>Steps to drill a hole</li>
+        <li>Mark hole location</li>
         <li>Center punch hole location</li>
         <li>Select and load drill bit</li>
         <li>Dab of cutting fluid (if needed)</li>
