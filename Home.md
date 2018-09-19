@@ -22,7 +22,6 @@
            <li>Metal bending/forming</li>
            <li>Broaching</li>
            <li>Restraining: Shaft collars, set screws, E-clips, etc.</li>
-           <li>Tapping</li>
            <li>Belts</li>
            <li>Dremel</li>
            <li>3D Printing</li>
