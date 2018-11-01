@@ -1,11 +1,7 @@
 Symbols
-
-⌀ = Diameter
-
-+ = Center mark
-
-" = Inches
-
-' = Feet
+* ⌀ = Diameter
+* '+' = Center mark
+* " = Inches
+* ' = Feet
 
  
