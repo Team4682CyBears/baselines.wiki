@@ -4,6 +4,14 @@ Symbols
 * " = Inches
 * ' = Feet
 
-Solid Line = Visible Line / Planar Transition 
-Dashed Line = 
+Lines
+* Solid Line = Visible Line / Planar Transition 
+* Dashed Line = Hidden Line
+* Chain Dotted = Center Line
+ 
+View
+* Section View = View as if the the part has been cut 
+* Cross Hatching = Solid Material 
+* All of the Views fold like it is a cube 
+
  
