@@ -16,4 +16,6 @@ View
 * Cross Hatching = Solid Material 
 * All of the Views fold like it is a cube 
 
+All measurements should be the minimum amount of measurements 
+
  
