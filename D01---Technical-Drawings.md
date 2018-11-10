@@ -1,3 +1,5 @@
+[https://docs.google.com/presentation/d/17BJ8NYTrurbKd5WwGYJ9rwL7S5sSeBaoUXO61U7eCDA](Link to PPt)
+
 Symbols
 * ⌀ = Diameter
 * '+' = Center mark
