@@ -4,4 +4,6 @@ Symbols
 * " = Inches
 * ' = Feet
 
+Solid Line = Visible Line / Planar Transition 
+Dashed Line = 
  
