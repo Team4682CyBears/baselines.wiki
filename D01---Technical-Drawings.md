@@ -1,5 +1,7 @@
 [Link to PPt](https://docs.google.com/presentation/d/17BJ8NYTrurbKd5WwGYJ9rwL7S5sSeBaoUXO61U7eCDA)
+
 [CIM motor bracket Technical drawing](https://drive.google.com/open?id=1zVm17PezDU8klmAQYzPL41jw-e2Ds67H)
+
 Symbols
 * ⌀ = Diameter
 * '+' = Center mark
